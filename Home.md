@@ -29,6 +29,5 @@ Welcome to the Unofficial-Dracoon-Client wiki!
 
 .
 
-Download:
-[https://github.com/jamesheck2019/Unofficial-Dracoon-Client/releases(https://github.com/jamesheck2019/Unofficial-Dracoon-Client/releases)
-.
+* Download:
+[https://github.com/jamesheck2019/Unofficial-Dracoon-Client/releases](https://github.com/jamesheck2019/Unofficial-Dracoon-Client/releases)
