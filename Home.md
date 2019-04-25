@@ -28,3 +28,7 @@ Welcome to the Unofficial-Dracoon-Client wiki!
 ![https://i.postimg.cc/yY13Y30d/ure-Wiz128.png](https://i.postimg.cc/yY13Y30d/ure-Wiz128.png)
 
 .
+
+Download:
+[https://github.com/jamesheck2019/Unofficial-Dracoon-Client/releases(https://github.com/jamesheck2019/Unofficial-Dracoon-Client/releases)
+.
