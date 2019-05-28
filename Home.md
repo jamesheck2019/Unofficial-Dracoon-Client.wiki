@@ -27,6 +27,8 @@ Welcome to the Unofficial-Dracoon-Client wiki!
 
 ![https://i.postimg.cc/yY13Y30d/ure-Wiz128.png](https://i.postimg.cc/yY13Y30d/ure-Wiz128.png)
 
+![https://i.postimg.cc/Kvx3M9PV/ure-Wiz422.png](https://i.postimg.cc/Kvx3M9PV/ure-Wiz422.png)
+
 .
 
 * Download:
