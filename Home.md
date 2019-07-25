@@ -11,7 +11,7 @@ Welcome to the Unofficial-Dracoon-Client wiki!
 	list bookmarked files folders
 	manage data rooms (create, edit, delete)
 
-![https://i.postimg.cc/HsZ39g2p/ure-Wiz121.png](https://i.postimg.cc/HsZ39g2p/ure-Wiz121.png)
+![https://i.postimg.cc/4xDTRTt1/ure-Wiz599.png](https://i.postimg.cc/4xDTRTt1/ure-Wiz599.png)
 
 ![https://i.postimg.cc/HxdQCZ2Z/ure-Wiz122.png](https://i.postimg.cc/HxdQCZ2Z/ure-Wiz122.png)
 
