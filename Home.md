@@ -1,15 +1,17 @@
 Welcome to the Unofficial-Dracoon-Client wiki!
 
-	software to manage your files in dracoon
-	copy files folders
-	move files folders
-	rename files folders
-	delete files folders
-	upload download files folders
-	share files folders
-	list shared files folders
-	list bookmarked files folders
-	manage data rooms (create, edit, delete)
+software to manage your files in dracoon
+* copy files folders
+* move files folders
+* rename files folders
+* delete files folders
+* upload download files folders
+* share files folders
+* list shared files folders
+* list bookmarked files folders
+* manage data rooms (create, edit, delete)
+* Send files from dracoon account to [Supported Cloud Services](https://github.com/loudKode/Easy-Cloud-Integration/wiki/Supported-Cloud-Services) with ability to specify transferred [video resolution](https://i.postimg.cc/HsVnV1tC/ure-Wiz660.png)
+
 
 ![https://i.postimg.cc/4xDTRTt1/ure-Wiz599.png](https://i.postimg.cc/4xDTRTt1/ure-Wiz599.png)
 
