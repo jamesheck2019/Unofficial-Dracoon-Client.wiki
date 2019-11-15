@@ -13,7 +13,7 @@ software to manage your files in dracoon
 * Send files from dracoon account to [Supported Cloud Services](https://github.com/loudKode/Easy-Cloud-Integration/wiki/Supported-Cloud-Services) with ability to specify transferred [video resolution](https://i.postimg.cc/HsVnV1tC/ure-Wiz660.png)
 
 
-![https://i.postimg.cc/4xDTRTt1/ure-Wiz599.png](https://i.postimg.cc/4xDTRTt1/ure-Wiz599.png)
+![https://i.postimg.cc/YCnSJBtc/Dracoon-Client-Scef-Vw-Qk-Gx.png](https://i.postimg.cc/YCnSJBtc/Dracoon-Client-Scef-Vw-Qk-Gx.png)
 
 ![https://i.postimg.cc/HxdQCZ2Z/ure-Wiz122.png](https://i.postimg.cc/HxdQCZ2Z/ure-Wiz122.png)
 
